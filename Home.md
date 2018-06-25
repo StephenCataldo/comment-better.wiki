@@ -14,6 +14,10 @@ These are the commands Stephen uses \
    `pwd` shows you what directory you are in 
 [on github, Clone or Download] \
 `git clone git@github.com:StephenCataldo/comment-better.git` \
+
+Now switch to the README for the npm commands to set up your working environment!
+
+And when you're ready to do work, create a branch:
 `git checkout -b branchname` \
 
 `git add {files you've worked on}`
