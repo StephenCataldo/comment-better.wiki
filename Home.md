@@ -12,12 +12,12 @@ These are the commands Stephen uses \
    This creates a directory called code.  \
 `cd code` \
    `pwd` shows you what directory you are in 
-[on github, Clone or Download] . 
-git clone git@github.com:StephenCataldo/comment-better.git . 
-git checkout -b branchname . 
+[on github, Clone or Download] \
+`git clone git@github.com:StephenCataldo/comment-better.git` \
+`git checkout -b branchname` \
 
-git add {files you've worked on}
-git commit -m "{Git Issue Number} nice clear explanation of what you did"
+`git add {files you've worked on}`
+`git commit -m "{Git Issue Number} nice clear explanation of what you did"`
 {repeat above steps till done, and tested!!}
 
 ** Switch in your chrome browser
